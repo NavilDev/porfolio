@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Portfolio — Navil Kabbouch Back-end</title>
+    <meta name="description" content="Portafolio de un desarrollador back-end. CV, proyectos y contacto.">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <!-- Navegación full-width -->
+    <header class="site-header">
+        <nav class="nav container">
+                        <a class="logo" href="#" aria-label="Inicio">
+                            <img src="assets/images/Logo.png" alt="Logo NK" class="logo-img" loading="eager">
+                        </a>
+                        <a class="brand" href="#"></a>
+            <button class="nav-toggle" aria-expanded="false" aria-controls="primary-navigation">
+                <span class="sr-only">Abrir menú</span>
+                <span class="hamburger"></span>
+            </button>
+            <ul id="primary-navigation" class="nav-links">
+                <li><a href="#education">Educación</a></li>
+                <li><a href="#projects">Proyectos</a></li>
+                <li><a href="#tech">Tecnologías</a></li>
+                <li><a href="#contact">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero: imagen grande con overlay a la izquierda -->
+    <section class="hero" aria-label="Portada">
+        <img src="assets/images/ChatGPT Image 12 oct 2025, 22_32_14.png" alt="Fondo hero" class="hero-bg" loading="lazy">
+
+        <div class="hero-overlay container">
+            <div class="hero-text">
+                <h1>Hola, soy Navil Kabbouch</h1>
+                <p>Desarrollador back-end especializado en Python
+                   con experiencia en el desarrollo de aplicaciones robustas y escalables. 
+                   Domino frameworks como Flask, y tengo conocimientos sólidos en inteligencia artificial aplicada con Python,
+                   integrando modelos y soluciones mediante APIs eficientes.
+                </p>
+
+                  <p> Tengo experiencia trabajando con bases de datos, gestionando datos de manera óptima,
+                   y manejo herramientas de contenedorización como Docker para garantizar despliegues consistentes y entornos de desarrollo reproducibles.
+                   Mi enfoque está en construir soluciones limpias, seguras y de alto rendimiento, aportando valor tanto en proyectos individuales como en equipos multidisciplinarios.
+                  </p>
+
+                <p>
+                   Estoy siempre en búsqueda de nuevos retos donde pueda aplicar mis habilidades técnicas, aprender nuevas tecnologías y contribuir a proyectos innovadores.
+                </p>
+
+                <div class="hero-actions">
+                                        <a class="btn btn-primary btn-hero" href="assets/CvNavil.pdf" download>
+                                                <span class="btn-icon" aria-hidden="true">
+                                                    <svg width="20" height="20" fill="none" viewBox="0 0 20 20"><path fill="currentColor" d="M10 2a1 1 0 0 1 1 1v8.586l2.293-2.293a1 1 0 1 1 1.414 1.414l-4 4a1 1 0 0 1-1.414 0l-4-4A1 1 0 1 1 6.293 9.293L9 12V3a1 1 0 0 1 1-1Z"/><rect width="16" height="2" x="2" y="16" fill="currentColor" rx="1"/></svg>
+                                                </span>
+                                                Descargar CV
+                                        </a>
+                                        <a class="btn btn-hero" href="https://github.com/NavilDev" target="_blank" rel="noopener">
+                                                <span class="btn-icon" aria-hidden="true">
+                                                    <svg width="20" height="20" fill="none" viewBox="0 0 20 20"><path fill="currentColor" fill-rule="evenodd" d="M10 2C5.03 2 1 6.03 1 11c0 3.99 2.56 7.37 6.11 8.57.45.08.62-.2.62-.44 0-.22-.01-.8-.01-1.57-2.49.54-3.02-1.2-3.02-1.2-.41-1.04-1-1.32-1-1.32-.82-.56.06-.55.06-.55.91.06 1.39.94 1.39.94.8 1.38 2.09.98 2.6.75.08-.58.31-.98.56-1.2-1.99-.23-4.09-.99-4.09-4.41 0-.97.35-1.76.93-2.38-.09-.23-.4-1.16.09-2.41 0 0 .75-.24 2.45.91A8.5 8.5 0 0 1 10 6.8c.76.003 1.53.1 2.25.29 1.7-1.15 2.45-.91 2.45-.91.49 1.25.18 2.18.09 2.41.58.62.93 1.41.93 2.38 0 3.43-2.1 4.18-4.1 4.41.32.28.6.83.6 1.67 0 1.2-.01 2.17-.01 2.47 0 .24.17.53.62.44C16.44 18.37 19 14.99 19 11c0-4.97-4.03-9-9-9Z" clip-rule="evenodd"/></svg>
+                                                </span>
+                                                GitHub
+                                        </a>
+                                        <a class="btn btn-hero" href="https://www.linkedin.com/in/navil-kabbouch-823699162" target="_blank" rel="noopener">
+                                                <span class="btn-icon" aria-hidden="true">
+                                                    <svg width="20" height="20" fill="none" viewBox="0 0 20 20"><rect width="20" height="20" fill="none"/><path fill="currentColor" d="M16.5 2h-13A1.5 1.5 0 0 0 2 3.5v13A1.5 1.5 0 0 0 3.5 18h13a1.5 1.5 0 0 0 1.5-1.5v-13A1.5 1.5 0 0 0 16.5 2ZM7.75 15.25h-2.5v-6.5h2.5v6.5Zm-1.25-7.5a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5Zm9 7.5h-2.5v-3.25c0-.69-.56-1.25-1.25-1.25s-1.25.56-1.25 1.25v3.25h-2.5v-6.5h2.5v.75c.41-.58 1.09-.95 1.83-.95 1.24 0 2.25 1.01 2.25 2.25v4.45Z"/></svg>
+                                                </span>
+                                                LinkedIn
+                                        </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contenido principal -->
+    <main class="site-main container">
+        <section id="education" class="card">
+                        <h2 class="section-title">
+                            <span class="section-icon" aria-hidden="true">
+                                <svg width="24" height="24" fill="none" viewBox="0 0 24 24"><path fill="currentColor" d="M12 3 2 9l10 6 10-6-10-6Zm0 8.75L4.21 9 12 4.25 19.79 9 12 11.75Zm-8 2.5v2.5c0 2.5 4.03 4.5 8 4.5s8-2 8-4.5v-2.5l-8 4.5-8-4.5Z"/></svg>
+                            </span>
+                            Educación y Certificaciones
+                        </h2>
+            <ul>
+                <li><strong>Técnico en Sistemas Microinformáticos y redes (SMR)</strong> — IES Villablanca</li>
+                <li><strong>Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)</strong> — IES Viasta Alegre</li>
+                <li><strong>Certificación:</strong> IBM AI Developer (IBM)</li>
+                <li><strong>Certificación:</strong> Python for Data Science, AI & Development (IBM)</li>
+                <li><strong>Certificación:</strong> Developing AI Applications with Python and Flask (IBM)</li>
+                <li><strong>Certificación:</strong> Building Generative AI-Powered Applications with Python (IBM)</li>
+
+            
+            </ul>
+        </section>
+
+        <section id="projects" class="card">
+                        <h2 class="section-title">
+                            <span class="section-icon" aria-hidden="true">
+                                <svg width="24" height="24" fill="none" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a1 1 0 0 1 1 1v1.07A7.002 7.002 0 0 1 19.93 11H21a1 1 0 1 1 0 2h-1.07A7.002 7.002 0 0 1 13 19.93V21a1 1 0 1 1-2 0v-1.07A7.002 7.002 0 0 1 4.07 13H3a1 1 0 1 1 0-2h1.07A7.002 7.002 0 0 1 11 4.07V3a1 1 0 0 1 1-1Zm0 4a5 5 0 1 0 0 10A5 5 0 0 0 12 6Z"/></svg>
+                            </span>
+                            Proyectos
+                        </h2>
+            <div class="projects-grid">
+                <article class="project">
+                    <h3>Rotación de Empleados</h3>
+                    <p>Sistema web de Machine Learning que predice la rotación de empleados. Backend en Flask + scikit-learn, frontend visual con Chart.js,
+                        y datos gestionados en SQLite. Proyecto integral que combina análisis predictivo y desarrollo web.</p>
+                    <a class="link" href="https://github.com/NavilDev/Rotacionempleados">Ver en GitHub</a>
+                    <a class="link" href="https://www.youtube.com/watch?v=qY7Sys1hi4s">Ver Demo</a>
+
+                </article>
+                <article class="project">
+                    <h3>Citas Barberia Automatizadas</h3>
+                    <p>MocoBarber es una aplicación web completa desarrollada con Python (Flask) que permite gestionar reservas de una barbería de manera totalmente automatizada.
+                       Los usuarios pueden reservar, confirmar y cancelar citas online, 
+                       recibiendo un correo de confirmación y sincronizando automáticamente la cita con el Google Calendar del barbero.</p>
+
+                    <a class="link" href="https://github.com/NavilDev/MocoBarber">Ver en GitHub</a>
+                    <a class="link" href="https://www.youtube.com/watch?v=rW3pdQmJuTU">Ver Demo</a>
+
+                </article>
+            </div>
+
+            <div class="projects-grid">
+                <article class="project">
+                    <h3>Chatbot Documentos</h3>
+                    <p>Chatbot para Documentos Inteligentes
+                        Aplicación web que permite subir PDFs, Word, TXT, CSV y otros archivos para generar resúmenes automáticos y responder preguntas específicas sobre su contenido. Construido con Flask, 
+                        Hugging Face Transformers y Python, combina NLP avanzado con una interfaz de chat intuitiva y responsiva.</p>
+                    <a class="link" href="https://github.com/NavilDev/ChatbotDocumentos">Ver en GitHub</a>
+                    <a class="link" href="https://www.youtube.com/watch?v=a0ja9w7VzHY">Ver Demo</a>
+
+                </article>
+                <article class="project">
+                    <h3>Traductor de Idiomas</h3>
+                    <p> Traducción entre los idiomas: **Español, Inglés, Francés, Alemán y Portugués**. - Detección automática del idioma de origen (`auto`).
+                        - Totalmente **gratuito y online** usando la API pública de MyMemory. - Frontend responsivo con modo claro/oscuro. - Backend ligero con Flask.</p>
+
+                    <a class="link" href="https://github.com/NavilDev/TraductorIdiomas">Ver en GitHub</a>
+                    <a class="link" href="https://www.youtube.com/watch?v=bPtvtRC_mFQ">Ver Demo</a>
+
+                </article>
+            </div>
+            <div class="projects-grid">
+                <article class="project">
+                    <h3>Recnocimiento de texto en imagenes</h3>
+                    <p>Esta aplicación web permite extraer texto de imágenes utilizando la tecnología OCR (Reconocimiento Óptico de Caracteres).
+                       El usuario puede subir o arrastrar una imagen al navegador, y el sistema procesa la imagen en el servidor con Tesseract,
+                    devolviendo el texto detectado en pantalla.Incluye una interfaz moderna, modo oscuro, y validación de archivos.
+                    El procesamiento se realiza con Python (Flask) en el backend y JavaScript en el frontend,
+                    logrando una experiencia fluida sin necesidad de recargar la página.</p>
+                    <a class="link" href="https://github.com/NavilDev/ReconocimientoTextoImagenes">Ver en GitHub</a>
+                    <a class="link" href="https://www.youtube.com/watch?v=rXnjgqidCHE">Ver Demo</a>
+
+                </article>
+                <article class="project">
+                    <h3>Riesgo Crediticio</h3>
+                    <p>Aplicación web con Flask y TensorFlow que predice el riesgo crediticio de un cliente a partir de sus datos financieros.
+                        Incluye generación de datos sintéticos, preprocesamiento, entrenamiento de modelo y visualización interactiva del resultado
+                         en tiempo real.
+</p>
+
+                    <a class="link" href="https://github.com/NavilDev/RiesgoCrediticio">Ver en GitHub</a>
+                    <a class="link" href="https://www.youtube.com/watch?v=f61kIiVZVcM">Ver Demo</a>
+
+                </article>
+            
+        </section>
+
+        <section id="tech" class="card">
+                                    <h2 class="section-title">
+                                        <span class="section-icon" aria-hidden="true">
+                                            <svg width="24" height="24" fill="none" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a1 1 0 0 1 1 1v1.07A7.002 7.002 0 0 1 19.93 11H21a1 1 0 1 1 0 2h-1.07A7.002 7.002 0 0 1 13 19.93V21a1 1 0 1 1-2 0v-1.07A7.002 7.002 0 0 1 4.07 13H3a1 1 0 1 1 0-2h1.07A7.002 7.002 0 0 1 11 4.07V3a1 1 0 0 1 1-1Zm0 4a5 5 0 1 0 0 10A5 5 0 0 0 12 6Z"/></svg>
+                                        </span>
+                                        Tecnologías
+                                    </h2>
+                                    <div class="tech-list">
+                                            <span class="tech"><span class="tech-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 256 256"><g><path fill="#539e43" d="M127.9 0C57.2 0 0 57.3 0 128c0 70.7 57.2 128 127.9 128c70.7 0 128-57.3 128-128c0-70.7-57.3-128-128-128zm0 240c-61.7 0-112-50.3-112-112c0-61.7 50.3-112 112-112c61.7 0 112 50.3 112 112c0 61.7-50.3 112-112 112z"/><path fill="#8cc84b" d="M127.9 16C66.2 16 16 66.3 16 128c0 61.7 50.2 112 111.9 112c61.7 0 112-50.3 112-112c0-61.7-50.3-112-112-112zm0 208c-53.1 0-96-42.9-96-96c0-53.1 42.9-96 96-96c53.1 0 96 42.9 96 96c0 53.1-42.9 96-96 96z"/><path fill="#fff" d="M127.9 32c-53.1 0-96 42.9-96 96c0 53.1 42.9 96 96 96c53.1 0 96-42.9 96-96c0-53.1-42.9-96-96-96zm0 176c-44.2 0-80-35.8-80-80c0-44.2 35.8-80 80-80c44.2 0 80 35.8 80 80c0 44.2-35.8 80-80 80z"/><path fill="#fff" d="M127.9 48c-44.2 0-80 35.8-80 80c0 44.2 35.8 80 80 80c44.2 0 80-35.8 80-80c0-44.2-35.8-80-80-80zm0 144c-35.3 0-64-28.7-64-64c0-35.3 28.7-64 64-64c35.3 0 64 28.7 64 64c0 35.3-28.7 64-64 64z"/></g></svg></span>Java</span>
+                                            <span class="tech"><span class="tech-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 256 256"><g><path fill="#3776ab" d="M128 0C57.3 0 0 57.3 0 128c0 70.7 57.3 128 128 128c70.7 0 128-57.3 128-128C256 57.3 198.7 0 128 0zm0 240c-61.7 0-112-50.3-112-112c0-61.7 50.3-112 112-112c61.7 0 112 50.3 112 112c0 61.7-50.3 112-112 112z"/><path fill="#ffd43b" d="M128 16c-61.7 0-112 50.3-112 112c0 61.7 50.3 112 112 112c61.7 0 112-50.3 112-112c0-61.7-50.3-112-112-112zm0 208c-53.1 0-96-42.9-96-96c0-53.1 42.9-96 96-96c53.1 0 96 42.9 96 96c0 53.1-42.9 96-96 96z"/><path fill="#fff" d="M128 32c-53.1 0-96 42.9-96 96c0 53.1 42.9 96 96 96c53.1 0 96-42.9 96-96c0-53.1-42.9-96-96-96zm0 176c-44.2 0-80-35.8-80-80c0-44.2 35.8-80 80-80c44.2 0 80 35.8 80 80c0 44.2-35.8 80-80 80z"/><path fill="#fff" d="M128 48c-44.2 0-80 35.8-80 80c0 44.2 35.8 80 80 80c44.2 0 80-35.8 80-80c0-44.2-35.8-80-80-80zm0 144c-35.3 0-64-28.7-64-64c0-35.3 28.7-64 64-64c35.3 0 64 28.7 64 64c0 35.3-28.7 64-64 64z"/></g></svg></span>Python</span>
+                                            <span class="tech"><span class="tech-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 256 256"><g><path fill="#2496ed" d="M128 0C57.3 0 0 57.3 0 128c0 70.7 57.3 128 128 128c70.7 0 128-57.3 128-128C256 57.3 198.7 0 128 0zm0 240c-61.7 0-112-50.3-112-112c0-61.7 50.3-112 112-112c61.7 0 112 50.3 112 112c0 61.7-50.3 112-112 112z"/><path fill="#fff" d="M128 32c-53.1 0-96 42.9-96 96c0 53.1 42.9 96 96 96c53.1 0 96-42.9 96-96c0-53.1-42.9-96-96-96zm0 176c-44.2 0-80-35.8-80-80c0-44.2 35.8-80 80-80c44.2 0 80 35.8 80 80c0 44.2-35.8 80-80 80z"/></g></svg></span>API</span>
+                                            <span class="tech"><span class="tech-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 256 256"><g><circle cx="128" cy="128" r="128" fill="#326ce5"/><path fill="#fff" d="M128 48c-44.2 0-80 35.8-80 80c0 44.2 35.8 80 80 80c44.2 0 80-35.8 80-80c0-44.2-35.8-80-80-80zm0 144c-35.3 0-64-28.7-64-64c0-35.3 28.7-64 64-64c35.3 0 64 28.7 64 64c0 35.3-28.7 64-64 64z"/></g></svg></span>Scikit-learn </span>
+                                            <span class="tech"><span class="tech-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 256 256"><g><ellipse cx="128" cy="128" rx="128" ry="128" fill="#336791"/><path fill="#fff" d="M128 48c-44.2 0-80 35.8-80 80c0 44.2 35.8 80 80 80c44.2 0 80-35.8 80-80c0-44.2-35.8-80-80-80zm0 144c-35.3 0-64-28.7-64-64c0-35.3 28.7-64 64-64c35.3 0 64 28.7 64 64c0 35.3-28.7 64-64 64z"/></g></svg></span>PostgreSQL</span>
+                                            <span class="tech"><span class="tech-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 256 256"><g><circle cx="128" cy="128" r="128" fill="#d82c20"/><path fill="#fff" d="M128 48c-44.2 0-80 35.8-80 80c0 44.2 35.8 80 80 80c44.2 0 80-35.8 80-80c0-44.2-35.8-80-80-80zm0 144c-35.3 0-64-28.7-64-64c0-35.3 28.7-64 64-64c35.3 0 64 28.7 64 64c0 35.3-28.7 64-64 64z"/></g></svg></span>SQL</span>
+                                            <span class="tech"><span class="tech-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 256 256"><g><rect width="256" height="256" rx="64" fill="#232f3e"/><path fill="#fff" d="M128 48c-44.2 0-80 35.8-80 80c0 44.2 35.8 80 80 80c44.2 0 80-35.8 80-80c0-44.2-35.8-80-80-80zm0 144c-35.3 0-64-28.7-64-64c0-35.3 28.7-64 64-64c35.3 0 64 28.7 64 64c0 35.3-28.7 64-64 64z"/></g></svg></span>FastApi</span>
+                                    </div>
+                                    <div class="tech-list">
+                                            <span class="tech"><span class="tech-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 256 256"><g><path fill="#539e43" d="M127.9 0C57.2 0 0 57.3 0 128c0 70.7 57.2 128 127.9 128c70.7 0 128-57.3 128-128c0-70.7-57.3-128-128-128zm0 240c-61.7 0-112-50.3-112-112c0-61.7 50.3-112 112-112c61.7 0 112 50.3 112 112c0 61.7-50.3 112-112 112z"/><path fill="#8cc84b" d="M127.9 16C66.2 16 16 66.3 16 128c0 61.7 50.2 112 111.9 112c61.7 0 112-50.3 112-112c0-61.7-50.3-112-112-112zm0 208c-53.1 0-96-42.9-96-96c0-53.1 42.9-96 96-96c53.1 0 96 42.9 96 96c0 53.1-42.9 96-96 96z"/><path fill="#fff" d="M127.9 32c-53.1 0-96 42.9-96 96c0 53.1 42.9 96 96 96c53.1 0 96-42.9 96-96c0-53.1-42.9-96-96-96zm0 176c-44.2 0-80-35.8-80-80c0-44.2 35.8-80 80-80c44.2 0 80 35.8 80 80c0 44.2-35.8 80-80 80z"/><path fill="#fff" d="M127.9 48c-44.2 0-80 35.8-80 80c0 44.2 35.8 80 80 80c44.2 0 80-35.8 80-80c0-44.2-35.8-80-80-80zm0 144c-35.3 0-64-28.7-64-64c0-35.3 28.7-64 64-64c35.3 0 64 28.7 64 64c0 35.3-28.7 64-64 64z"/></g></svg></span>Tensorflow</span>
+                                            <span class="tech"><span class="tech-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 256 256"><g><path fill="#3776ab" d="M128 0C57.3 0 0 57.3 0 128c0 70.7 57.3 128 128 128c70.7 0 128-57.3 128-128C256 57.3 198.7 0 128 0zm0 240c-61.7 0-112-50.3-112-112c0-61.7 50.3-112 112-112c61.7 0 112 50.3 112 112c0 61.7-50.3 112-112 112z"/><path fill="#ffd43b" d="M128 16c-61.7 0-112 50.3-112 112c0 61.7 50.3 112 112 112c61.7 0 112-50.3 112-112c0-61.7-50.3-112-112-112zm0 208c-53.1 0-96-42.9-96-96c0-53.1 42.9-96 96-96c53.1 0 96 42.9 96 96c0 53.1-42.9 96-96 96z"/><path fill="#fff" d="M128 32c-53.1 0-96 42.9-96 96c0 53.1 42.9 96 96 96c53.1 0 96-42.9 96-96c0-53.1-42.9-96-96-96zm0 176c-44.2 0-80-35.8-80-80c0-44.2 35.8-80 80-80c44.2 0 80 35.8 80 80c0 44.2-35.8 80-80 80z"/><path fill="#fff" d="M128 48c-44.2 0-80 35.8-80 80c0 44.2 35.8 80 80 80c44.2 0 80-35.8 80-80c0-44.2-35.8-80-80-80zm0 144c-35.3 0-64-28.7-64-64c0-35.3 28.7-64 64-64c35.3 0 64 28.7 64 64c0 35.3-28.7 64-64 64z"/></g></svg></span>Pandas</span>
+                                            <span class="tech"><span class="tech-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 256 256"><g><path fill="#2496ed" d="M128 0C57.3 0 0 57.3 0 128c0 70.7 57.3 128 128 128c70.7 0 128-57.3 128-128C256 57.3 198.7 0 128 0zm0 240c-61.7 0-112-50.3-112-112c0-61.7 50.3-112 112-112c61.7 0 112 50.3 112 112c0 61.7-50.3 112-112 112z"/><path fill="#fff" d="M128 32c-53.1 0-96 42.9-96 96c0 53.1 42.9 96 96 96c53.1 0 96-42.9 96-96c0-53.1-42.9-96-96-96zm0 176c-44.2 0-80-35.8-80-80c0-44.2 35.8-80 80-80c44.2 0 80 35.8 80 80c0 44.2-35.8 80-80 80z"/></g></svg></span>JSON</span>
+                                            <span class="tech"><span class="tech-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 256 256"><g><circle cx="128" cy="128" r="128" fill="#326ce5"/><path fill="#fff" d="M128 48c-44.2 0-80 35.8-80 80c0 44.2 35.8 80 80 80c44.2 0 80-35.8 80-80c0-44.2-35.8-80-80-80zm0 144c-35.3 0-64-28.7-64-64c0-35.3 28.7-64 64-64c35.3 0 64 28.7 64 64c0 35.3-28.7 64-64 64z"/></g></svg></span>Faker</span>
+                                            <span class="tech"><span class="tech-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 256 256"><g><ellipse cx="128" cy="128" rx="128" ry="128" fill="#336791"/><path fill="#fff" d="M128 48c-44.2 0-80 35.8-80 80c0 44.2 35.8 80 80 80c44.2 0 80-35.8 80-80c0-44.2-35.8-80-80-80zm0 144c-35.3 0-64-28.7-64-64c0-35.3 28.7-64 64-64c35.3 0 64 28.7 64 64c0 35.3-28.7 64-64 64z"/></g></svg></span>Joblib</span>
+                                            <span class="tech"><span class="tech-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 256 256"><g><circle cx="128" cy="128" r="128" fill="#d82c20"/><path fill="#fff" d="M128 48c-44.2 0-80 35.8-80 80c0 44.2 35.8 80 80 80c44.2 0 80-35.8 80-80c0-44.2-35.8-80-80-80zm0 144c-35.3 0-64-28.7-64-64c0-35.3 28.7-64 64-64c35.3 0 64 28.7 64 64c0 35.3-28.7 64-64 64z"/></g></svg></span>Pytesseract (OCR)</span>
+                                            <span class="tech"><span class="tech-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 256 256"><g><rect width="256" height="256" rx="64" fill="#232f3e"/><path fill="#fff" d="M128 48c-44.2 0-80 35.8-80 80c0 44.2 35.8 80 80 80c44.2 0 80-35.8 80-80c0-44.2-35.8-80-80-80zm0 144c-35.3 0-64-28.7-64-64c0-35.3 28.7-64 64-64c35.3 0 64 28.7 64 64c0 35.3-28.7 64-64 64z"/></g></svg></span>Pillow (PIL)</span>
+                                    </div>
+
+                                    <div class="tech-list">
+                                            <span class="tech"><span class="tech-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 256 256"><g><path fill="#539e43" d="M127.9 0C57.2 0 0 57.3 0 128c0 70.7 57.2 128 127.9 128c70.7 0 128-57.3 128-128c0-70.7-57.3-128-128-128zm0 240c-61.7 0-112-50.3-112-112c0-61.7 50.3-112 112-112c61.7 0 112 50.3 112 112c0 61.7-50.3 112-112 112z"/><path fill="#8cc84b" d="M127.9 16C66.2 16 16 66.3 16 128c0 61.7 50.2 112 111.9 112c61.7 0 112-50.3 112-112c0-61.7-50.3-112-112-112zm0 208c-53.1 0-96-42.9-96-96c0-53.1 42.9-96 96-96c53.1 0 96 42.9 96 96c0 53.1-42.9 96-96 96z"/><path fill="#fff" d="M127.9 32c-53.1 0-96 42.9-96 96c0 53.1 42.9 96 96 96c53.1 0 96-42.9 96-96c0-53.1-42.9-96-96-96zm0 176c-44.2 0-80-35.8-80-80c0-44.2 35.8-80 80-80c44.2 0 80 35.8 80 80c0 44.2-35.8 80-80 80z"/><path fill="#fff" d="M127.9 48c-44.2 0-80 35.8-80 80c0 44.2 35.8 80 80 80c44.2 0 80-35.8 80-80c0-44.2-35.8-80-80-80zm0 144c-35.3 0-64-28.7-64-64c0-35.3 28.7-64 64-64c35.3 0 64 28.7 64 64c0 35.3-28.7 64-64 64z"/></g></svg></span>Numpy</span>
+                                            <span class="tech"><span class="tech-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 256 256"><g><path fill="#3776ab" d="M128 0C57.3 0 0 57.3 0 128c0 70.7 57.3 128 128 128c70.7 0 128-57.3 128-128C256 57.3 198.7 0 128 0zm0 240c-61.7 0-112-50.3-112-112c0-61.7 50.3-112 112-112c61.7 0 112 50.3 112 112c0 61.7-50.3 112-112 112z"/><path fill="#ffd43b" d="M128 16c-61.7 0-112 50.3-112 112c0 61.7 50.3 112 112 112c61.7 0 112-50.3 112-112c0-61.7-50.3-112-112-112zm0 208c-53.1 0-96-42.9-96-96c0-53.1 42.9-96 96-96c53.1 0 96 42.9 96 96c0 53.1-42.9 96-96 96z"/><path fill="#fff" d="M128 32c-53.1 0-96 42.9-96 96c0 53.1 42.9 96 96 96c53.1 0 96-42.9 96-96c0-53.1-42.9-96-96-96zm0 176c-44.2 0-80-35.8-80-80c0-44.2 35.8-80 80-80c44.2 0 80 35.8 80 80c0 44.2-35.8 80-80 80z"/><path fill="#fff" d="M128 48c-44.2 0-80 35.8-80 80c0 44.2 35.8 80 80 80c44.2 0 80-35.8 80-80c0-44.2-35.8-80-80-80zm0 144c-35.3 0-64-28.7-64-64c0-35.3 28.7-64 64-64c35.3 0 64 28.7 64 64c0 35.3-28.7 64-64 64z"/></g></svg></span>html</span>
+                                            <span class="tech"><span class="tech-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 256 256"><g><path fill="#2496ed" d="M128 0C57.3 0 0 57.3 0 128c0 70.7 57.3 128 128 128c70.7 0 128-57.3 128-128C256 57.3 198.7 0 128 0zm0 240c-61.7 0-112-50.3-112-112c0-61.7 50.3-112 112-112c61.7 0 112 50.3 112 112c0 61.7-50.3 112-112 112z"/><path fill="#fff" d="M128 32c-53.1 0-96 42.9-96 96c0 53.1 42.9 96 96 96c53.1 0 96-42.9 96-96c0-53.1-42.9-96-96-96zm0 176c-44.2 0-80-35.8-80-80c0-44.2 35.8-80 80-80c44.2 0 80 35.8 80 80c0 44.2-35.8 80-80 80z"/></g></svg></span>Flask</span>
+                                            <span class="tech"><span class="tech-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 256 256"><g><circle cx="128" cy="128" r="128" fill="#326ce5"/><path fill="#fff" d="M128 48c-44.2 0-80 35.8-80 80c0 44.2 35.8 80 80 80c44.2 0 80-35.8 80-80c0-44.2-35.8-80-80-80zm0 144c-35.3 0-64-28.7-64-64c0-35.3 28.7-64 64-64c35.3 0 64 28.7 64 64c0 35.3-28.7 64-64 64z"/></g></svg></span>Tesseract OCR Engine </span>
+                                            <span class="tech"><span class="tech-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 256 256"><g><ellipse cx="128" cy="128" rx="128" ry="128" fill="#336791"/><path fill="#fff" d="M128 48c-44.2 0-80 35.8-80 80c0 44.2 35.8 80 80 80c44.2 0 80-35.8 80-80c0-44.2-35.8-80-80-80zm0 144c-35.3 0-64-28.7-64-64c0-35.3 28.7-64 64-64c35.3 0 64 28.7 64 64c0 35.3-28.7 64-64 64z"/></g></svg></span>Fetch API </span>
+                                            <span class="tech"><span class="tech-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 256 256"><g><circle cx="128" cy="128" r="128" fill="#d82c20"/><path fill="#fff" d="M128 48c-44.2 0-80 35.8-80 80c0 44.2 35.8 80 80 80c44.2 0 80-35.8 80-80c0-44.2-35.8-80-80-80zm0 144c-35.3 0-64-28.7-64-64c0-35.3 28.7-64 64-64c35.3 0 64 28.7 64 64c0 35.3-28.7 64-64 64z"/></g></svg></span>Chart.js</span>
+                                            <span class="tech"><span class="tech-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 256 256"><g><rect width="256" height="256" rx="64" fill="#232f3e"/><path fill="#fff" d="M128 48c-44.2 0-80 35.8-80 80c0 44.2 35.8 80 80 80c44.2 0 80-35.8 80-80c0-44.2-35.8-80-80-80zm0 144c-35.3 0-64-28.7-64-64c0-35.3 28.7-64 64-64c35.3 0 64 28.7 64 64c0 35.3-28.7 64-64 64z"/></g></svg></span>Matplotlib</span>
+                                    </div>
+
+                                    <div class="tech-list">
+                                            <span class="tech"><span class="tech-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 256 256"><g><path fill="#539e43" d="M127.9 0C57.2 0 0 57.3 0 128c0 70.7 57.2 128 127.9 128c70.7 0 128-57.3 128-128c0-70.7-57.3-128-128-128zm0 240c-61.7 0-112-50.3-112-112c0-61.7 50.3-112 112-112c61.7 0 112 50.3 112 112c0 61.7-50.3 112-112 112z"/><path fill="#8cc84b" d="M127.9 16C66.2 16 16 66.3 16 128c0 61.7 50.2 112 111.9 112c61.7 0 112-50.3 112-112c0-61.7-50.3-112-112-112zm0 208c-53.1 0-96-42.9-96-96c0-53.1 42.9-96 96-96c53.1 0 96 42.9 96 96c0 53.1-42.9 96-96 96z"/><path fill="#fff" d="M127.9 32c-53.1 0-96 42.9-96 96c0 53.1 42.9 96 96 96c53.1 0 96-42.9 96-96c0-53.1-42.9-96-96-96zm0 176c-44.2 0-80-35.8-80-80c0-44.2 35.8-80 80-80c44.2 0 80 35.8 80 80c0 44.2-35.8 80-80 80z"/><path fill="#fff" d="M127.9 48c-44.2 0-80 35.8-80 80c0 44.2 35.8 80 80 80c44.2 0 80-35.8 80-80c0-44.2-35.8-80-80-80zm0 144c-35.3 0-64-28.7-64-64c0-35.3 28.7-64 64-64c35.3 0 64 28.7 64 64c0 35.3-28.7 64-64 64z"/></g></svg></span>css</span>
+                                            <span class="tech"><span class="tech-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 256 256"><g><path fill="#3776ab" d="M128 0C57.3 0 0 57.3 0 128c0 70.7 57.3 128 128 128c70.7 0 128-57.3 128-128C256 57.3 198.7 0 128 0zm0 240c-61.7 0-112-50.3-112-112c0-61.7 50.3-112 112-112c61.7 0 112 50.3 112 112c0 61.7-50.3 112-112 112z"/><path fill="#ffd43b" d="M128 16c-61.7 0-112 50.3-112 112c0 61.7 50.3 112 112 112c61.7 0 112-50.3 112-112c0-61.7-50.3-112-112-112zm0 208c-53.1 0-96-42.9-96-96c0-53.1 42.9-96 96-96c53.1 0 96 42.9 96 96c0 53.1-42.9 96-96 96z"/><path fill="#fff" d="M128 32c-53.1 0-96 42.9-96 96c0 53.1 42.9 96 96 96c53.1 0 96-42.9 96-96c0-53.1-42.9-96-96-96zm0 176c-44.2 0-80-35.8-80-80c0-44.2 35.8-80 80-80c44.2 0 80 35.8 80 80c0 44.2-35.8 80-80 80z"/><path fill="#fff" d="M128 48c-44.2 0-80 35.8-80 80c0 44.2 35.8 80 80 80c44.2 0 80-35.8 80-80c0-44.2-35.8-80-80-80zm0 144c-35.3 0-64-28.7-64-64c0-35.3 28.7-64 64-64c35.3 0 64 28.7 64 64c0 35.3-28.7 64-64 64z"/></g></svg></span>JacaScript</span>
+                                            <span class="tech"><span class="tech-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 256 256"><g><path fill="#2496ed" d="M128 0C57.3 0 0 57.3 0 128c0 70.7 57.3 128 128 128c70.7 0 128-57.3 128-128C256 57.3 198.7 0 128 0zm0 240c-61.7 0-112-50.3-112-112c0-61.7 50.3-112 112-112c61.7 0 112 50.3 112 112c0 61.7-50.3 112-112 112z"/><path fill="#fff" d="M128 32c-53.1 0-96 42.9-96 96c0 53.1 42.9 96 96 96c53.1 0 96-42.9 96-96c0-53.1-42.9-96-96-96zm0 176c-44.2 0-80-35.8-80-80c0-44.2 35.8-80 80-80c44.2 0 80 35.8 80 80c0 44.2-35.8 80-80 80z"/></g></svg></span>Git</span>
+                                            <span class="tech"><span class="tech-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 256 256"><g><circle cx="128" cy="128" r="128" fill="#326ce5"/><path fill="#fff" d="M128 48c-44.2 0-80 35.8-80 80c0 44.2 35.8 80 80 80c44.2 0 80-35.8 80-80c0-44.2-35.8-80-80-80zm0 144c-35.3 0-64-28.7-64-64c0-35.3 28.7-64 64-64c35.3 0 64 28.7 64 64c0 35.3-28.7 64-64 64z"/></g></svg></span>IA Generatia</span>
+                                            <span class="tech"><span class="tech-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 256 256"><g><ellipse cx="128" cy="128" rx="128" ry="128" fill="#336791"/><path fill="#fff" d="M128 48c-44.2 0-80 35.8-80 80c0 44.2 35.8 80 80 80c44.2 0 80-35.8 80-80c0-44.2-35.8-80-80-80zm0 144c-35.3 0-64-28.7-64-64c0-35.3 28.7-64 64-64c35.3 0 64 28.7 64 64c0 35.3-28.7 64-64 64z"/></g></svg></span>Machine learning</span>
+                                            <span class="tech"><span class="tech-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 256 256"><g><circle cx="128" cy="128" r="128" fill="#d82c20"/><path fill="#fff" d="M128 48c-44.2 0-80 35.8-80 80c0 44.2 35.8 80 80 80c44.2 0 80-35.8 80-80c0-44.2-35.8-80-80-80zm0 144c-35.3 0-64-28.7-64-64c0-35.3 28.7-64 64-64c35.3 0 64 28.7 64 64c0 35.3-28.7 64-64 64z"/></g></svg></span>Deep Learning</span>
+                                            <span class="tech"><span class="tech-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 256 256"><g><rect width="256" height="256" rx="64" fill="#232f3e"/><path fill="#fff" d="M128 48c-44.2 0-80 35.8-80 80c0 44.2 35.8 80 80 80c44.2 0 80-35.8 80-80c0-44.2-35.8-80-80-80zm0 144c-35.3 0-64-28.7-64-64c0-35.3 28.7-64 64-64c35.3 0 64 28.7 64 64c0 35.3-28.7 64-64 64z"/></g></svg></span>IA</span>
+                                    </div>
+        </section>
+
+        <section id="contact" class="card">
+                                    <h2 class="section-title">
+                                        <span class="section-icon" aria-hidden="true">
+                                            <svg width="24" height="24" fill="none" viewBox="0 0 24 24"><path fill="currentColor" d="M21 4a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h18Zm-1 2.41-8 6.4-8-6.4V18h16V6.41ZM19.2 6H4.8l7.2 5.76L19.2 6Z"/></svg>
+                                        </span>
+                                        Contacto
+                                    </h2>
+                                    <p>¡Hablemos! Si eres un reclutador, tienes un proyecto o una oportunidad de colaboración,
+                                        no dudes en escribirme. Completa el formulario y te responderé lo antes posible.
+                                        Estoy disponible para contribuir en proyectos desafiantes y aportar mi experiencia en desarrollo back-end.</p>
+                                    <form id="contact-form" class="contact-form modern-form">
+                                            <div class="form-group">
+                                                <span class="input-icon" aria-hidden="true">
+                                                    <svg width="20" height="20" fill="none" viewBox="0 0 20 20"><circle cx="10" cy="10" r="9" stroke="#3b82f6" stroke-width="2"/><path d="M10 10a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4Z" fill="#3b82f6"/></svg>
+                                                </span>
+                                                <input id="name" name="name" type="text" required placeholder="Nombre">
+                                            </div>
+                                            <div class="form-group">
+                                                <span class="input-icon" aria-hidden="true">
+                                                    <svg width="20" height="20" fill="none" viewBox="0 0 20 20"><rect x="2" y="4" width="16" height="12" rx="2" stroke="#3b82f6" stroke-width="2"/><path d="M2 4l8 7 8-7" stroke="#3b82f6" stroke-width="2"/></svg>
+                                                </span>
+                                                <input id="email" name="email" type="email" required placeholder="Email">
+                                            </div>
+                                            <div class="form-group">
+                                                <span class="input-icon" aria-hidden="true">
+                                                    <svg width="20" height="20" fill="none" viewBox="0 0 20 20"><rect x="3" y="5" width="14" height="10" rx="2" stroke="#3b82f6" stroke-width="2"/><path d="M5 8h10M5 12h6" stroke="#3b82f6" stroke-width="2"/></svg>
+                                                </span>
+                                                <textarea id="message" name="message" rows="5" required placeholder="Mensaje"></textarea>
+                                            </div>
+                                            <button class="btn btn-primary btn-hero" type="submit">
+                                                <span class="btn-icon" aria-hidden="true">
+                                                    <svg width="20" height="20" fill="none" viewBox="0 0 20 20"><path fill="#fff" d="M2 16.5V18h1.5l9.06-9.06-1.5-1.5L2 16.5Zm14.85-8.36a1.003 1.003 0 0 0 0-1.42l-2.34-2.34a1.003 1.003 0 0 0-1.42 0l-1.13 1.13 3.76 3.76 1.13-1.13Z"/></svg>
+                                                </span>
+                                                Enviar
+                                            </button>
+                                                        <div id="form-confirmation" class="form-confirmation" role="status" aria-live="polite" hidden>
+                                                            ¡Listo! Se abrió tu cliente de correo. Revisa y confirma el envío.
+                                                        </div>
+                                    </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">© <span id="year"></span> Navil Kabbouch — Desarrollador Back-end</div>
+    </footer>
+
+    <script src="assets/js/main.js" defer></script>
+</body>
+</html>
